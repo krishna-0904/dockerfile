@@ -1,5 +1,5 @@
 FROM almalinux:9
-RUN cd /tmp
+WORKDIR cd /tmp
 RUN mkdir docker 
 RUN echo "current working directory ${pwd}"
 CMD ["sleep", "200"]
